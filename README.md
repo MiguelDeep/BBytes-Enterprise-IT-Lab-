@@ -1,5 +1,6 @@
 
-# BBytes Enterprise IT Lab · Aula 02
+# BBytes Enterprise IT Lab 
+
 
 **MAN-01.02** · Projeto 01 · Help Desk empresarial  
 Miguel Nanga Manuel · 22 de dezembro de 2026 · Versão 1.0
